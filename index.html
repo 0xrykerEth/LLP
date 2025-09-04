@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TOTAL LLP Position</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <div class="pill">LLP Account <code>281474976710654</code></div>
+        <div class="refresh" id="refreshInfo">Ready</div>
+      </div>
+      <div class="row">
+        <div>
+          <h1>TOTAL LLP Position</h1>
+          <div class="value" id="totalValue">$0.00</div>
+          <div class="footer">
+            <span class="pill">Positions counted: <strong id="posCount">0</strong></span>
+            <span class="pill">Source: <code>mainnet.zklighter.elliot.ai</code></span>
+            <span class="badge">Auto-refreshing</span>
+          </div>
+        </div>
+      </div>
+      <div class="notice" id="errorNotice" hidden></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+ </html>
+
+
